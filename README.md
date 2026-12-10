@@ -33,7 +33,14 @@ python_scripts/
 │
 └── tutorials/                      # Materiais de estudo e introdução a Python
     ├── intro-to-python.py          # Guia prático de tipos, estruturas e chamadas de API
-    └── intro_to_python_notebook.ipynb # Versão interativa em Jupyter Notebook
+    ├── intro_to_python_notebook.ipynb # Versão interativa em Jupyter Notebook
+    └── fronteiras/                 # Fronteira, localidade e testes determinísticos (guia IA sem mágica)
+        ├── faltas.py               # A regra atrás de uma fronteira: quem_procurar()
+        ├── versao_com_fronteira.py # Tela, relatório e mensagem usando a mesma regra
+        ├── versao_espalhada.py     # As mesmas partes, cada uma com a sua cópia da regra
+        ├── dados_exemplo.py        # Frequência inventada de duas escolas
+        ├── test_faltas.py          # Dez casos conferidos pela porta de entrada
+        └── README.md               # Explicação e exercícios com um agente
 ```
 
 ---
@@ -76,6 +83,12 @@ Consulte a [documentação detalhada do split_pdf](split_pdf/README.md) para tod
 - **`get_page_title_from_google_play_packages.py`**: Realiza web scraping na Google Play Store para extrair metadados (nome do app, desenvolvedor e categoria) a partir de uma lista de package IDs.
 - **`qr_code_generator.ipynb`**: Criação de QR Codes estilizados para links e textos.
 - **`financial_merge.ipynb`**: Autenticação com PyDrive e fusão de dados financeiros.
+
+---
+
+### 📚 Tutoriais (`tutorials/`)
+- **`intro-to-python.py`**: Tipos, condicionais, loops e uma chamada de API, com comentários em português.
+- **`fronteiras/`**: Exemplo do guia [IA sem mágica](https://efrem.io/ia/pensamento-computacional/) sobre fronteira, módulo profundo, localidade e testes determinísticos. A mesma regra de faltas escrita atrás de uma fronteira e espalhada em três lugares. Só Python puro: `cd tutorials/fronteiras && python3 -m unittest -v`. Veja o [README do exemplo](tutorials/fronteiras/README.md).
 
 ---
 
